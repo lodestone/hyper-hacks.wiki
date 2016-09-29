@@ -28,3 +28,11 @@ launch = function(appname)
 end
 k:bind({}, 'f', nil, function() launch('Finder') end)
 ```
+
+* Trigger another keystroke, `HYPER+L` sends `⌃L`
+
+```lua
+-- Trigger another keystroke
+k:bind({}, 'l', nil, function() hs.eventtap.keyStroke({'⌃'}, 'l'); k.triggered = true; end)
+```
+
