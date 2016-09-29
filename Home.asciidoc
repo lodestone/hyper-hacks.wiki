@@ -1,3 +1,19 @@
 = Hyper Hacks
 
 
+== init.lua
+
+* Trigger existing hyper key shortcuts:
+
+```lua
+-- Trigger existing hyper key shortcuts
+
+k:bind({}, 'm', nil, function() hs.eventtap.keyStroke({"cmd","alt","shift","ctrl"}, 'm') end)
+```
+
+* Call to a shell. _Make sure to include the full path to the script/binary._
+
+```lua
+k:bind({}, 's', nil, function() hs.task.new('/usr/bin/say', nil, {'Hello, this is a test'}):start(); end)
+
+```
