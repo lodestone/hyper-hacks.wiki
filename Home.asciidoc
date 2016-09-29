@@ -17,3 +17,14 @@ k:bind({}, 'm', nil, function() hs.eventtap.keyStroke({"cmd","alt","shift","ctrl
 k:bind({}, 's', nil, function() hs.task.new('/usr/bin/say', nil, {'Hello, this is a test'}):start(); end)
 
 ```
+
+* Launch or focus an App:
+
+```lua
+-- Launch or Focus an App
+launch = function(appname)
+  hs.application.launchOrFocus(appname)
+  k.triggered = true
+end
+k:bind({}, 'f', nil, function() launch('Finder') end)
+```
