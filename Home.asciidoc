@@ -1,5 +1,6 @@
 = Hyper Hacks
 
+http://pastebin.com/A0VFHRtL[LUA Keycode Reference]
 
 == init.lua
 
